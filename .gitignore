@@ -1,0 +1,94 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Testing
+/coverage
+coverage/
+
+# Next.js (Frontend)
+/.next/
+/out/
+.next/
+out/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/dist/
+
+# Production builds
+/build
+build/
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# Python (Backend)
+backend/__pycache__/
+backend/*.py[cod]
+backend/*$py.class
+backend/*.so
+backend/.Python
+backend/venv/
+backend/env/
+backend/ENV/
+backend/.venv
+
+# Data files - Ignore large CSV files
+backend/data/links.csv
+backend/data/movies.csv
+backend/data/ratings.csv
+backend/data/movies_enhanced_omdb.csv
+
+# Keep the data folder structure but ignore the files
+!backend/data/.gitkeep
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# OS files
+.DS_Store
+*.pem
+*.swp
+*.swo
+*~
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Misc
+.cache/
+.temp/
+.tmp/
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
